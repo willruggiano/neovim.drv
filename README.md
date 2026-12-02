@@ -1,3 +1,6 @@
+> [!NOTE] This repository has moved to tangled.org (why not?!). Follow its
+> development: <https://tangled.org/willruggiano.dev/neovim.drv>
+
 # neovim.drv
 
 This is my personal Neovim environment, packaged as a Nix flake.
@@ -16,4 +19,4 @@ plugins/     # where all the lua code is for various plugins
   bombadil/  # my personal "plugin", with my colorscheme, keymaps, options, et al
 ```
 
-[neovim.nix]: https://github.com/willruggiano/neovim.nix
+[neovim.nix]: https://tangled.org/willruggiano.dev/neovim.nix

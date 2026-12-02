@@ -1,4 +1,5 @@
-> [!NOTE] This repository has moved to tangled.org (why not?!). Follow its
+> [!NOTE]
+> This repository has moved to tangled.org (why not?!). Follow its
 > development: <https://tangled.org/willruggiano.dev/neovim.drv>
 
 # neovim.drv
